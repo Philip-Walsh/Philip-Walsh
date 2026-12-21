@@ -13,15 +13,16 @@
 ### Right now
 
 - Running the Claude Code rollout at Waystar: access, guardrails, and getting engineers to actually like it.
+- Building with MCP since before it was cool: servers, templates and a weather tool that LLMs can actually call.
 - Moving teams onto Harness and into GCP, one pipeline at a time.
 - Keeping the GitHub org tidy so nobody has to think about branch protection at 2 a.m.
 
 ### Things I've built
 
-- **[terminal-qr](https://github.com/Philip-Walsh/terminal-qr)** — QR codes in your terminal, in C#. Has tests, CI and a Docker image, because even toys deserve a pipeline.
+- **[weathernode](https://github.com/Philip-Walsh/weathernode)** — live weather over REST *and* MCP, with caching so the upstream API stops hating you. My go-to for wiring an LLM to real data.
+- **[mcp](https://github.com/Philip-Walsh/mcp)** — Python MCP server template: STDIO or streamable HTTP, Dockerised, use-this-template ready. The seed for my Hugging Face MCP spaces.
 - **[recipe-api](https://github.com/Philip-Walsh/recipe-api)** — a .NET API with its Helm chart and Harness pipelines in one repo. The whole delivery path, end to end.
-- **[devkit](https://github.com/Philip-Walsh/devkit)** — Python CLI that builds, scans, signs and SBOMs a container in one command. The DevOps I wish lived in everyone's terminal.
-- **[weathernode](https://github.com/Philip-Walsh/weathernode)** — live weather over REST *and* MCP, with caching so the upstream API stops hating you.
+- **[terminal-qr](https://github.com/Philip-Walsh/terminal-qr)** — QR codes in your terminal, in C#. Has tests, CI and a Docker image, because even toys deserve a pipeline.
 - **[wordsIK](https://github.com/Philip-Walsh/wordsIK)** — language-learning content toolkit in TypeScript. MIT, Hacktoberfest, open to PRs.
 - **[Forbidden Ramen](https://spaghettis.netlify.app/)** — a Next.js ramen builder with bill splitting. Started as a CSS challenge, got out of hand.
 
