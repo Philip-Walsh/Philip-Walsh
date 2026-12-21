@@ -1,33 +1,63 @@
+<div align="center">
+
 # Philip Walsh
 
-**DevOps Engineer at Waystar** · Platform engineering, CI/CD and secure delivery on Kubernetes.
+**DevOps Engineer at Waystar** · I make shipping software boring, in the best way.
 
-Built in Ireland, based in the Louisville, KY area.
+☘️ Built in Ireland → operating out of Louisville, KY 🦅
 
 [Portfolio](https://philip-walsh.github.io/) · [LinkedIn](https://www.linkedin.com/in/philip-walsh-01) · [Writing](https://dev.to/philipwalsh) · [CodePen](https://codepen.io/Philip-Walsh)
 
-## Selected work
+</div>
 
-- [terminal-qr](https://github.com/Philip-Walsh/terminal-qr) — C# CLI that renders QR codes in the terminal; xUnit tests, GitHub Actions CI, published Docker image.
-- [recipe-api](https://github.com/Philip-Walsh/recipe-api) — .NET API delivered with a Helm chart and Harness CI/CD pipelines (consolidation in progress).
-- [devkit](https://github.com/Philip-Walsh/devkit) — Python CLI that builds, scans, signs and produces SBOMs for containers in one command.
-- [weathernode](https://github.com/Philip-Walsh/weathernode) — Express service exposing live weather over REST and MCP, with database caching to cut upstream calls.
-- [wordsIK](https://github.com/Philip-Walsh/wordsIK) — TypeScript language-learning app; MIT licensed, Hacktoberfest participant.
-- [Philip-Walsh.github.io](https://github.com/Philip-Walsh/Philip-Walsh.github.io) — this portfolio, vanilla JavaScript with CI and unit tests.
+### Right now
 
-## Background
+- Running the Claude Code rollout at Waystar: access, guardrails, and getting engineers to actually like it.
+- Moving teams onto Harness and into GCP, one pipeline at a time.
+- Keeping the GitHub org tidy so nobody has to think about branch protection at 2 a.m.
 
-- **Waystar** (2026–present) — DevOps Engineer.
-- **Ericsson** (2021–2025), most recently Senior DevOps Engineer — Backstage developer-portal plugins, product security scanning, and a GenAI coding-assistant pilot that was adopted company-wide.
-- **M.Sc. Applied Software Engineering**, Technological University of the Shannon.
+### Things I've built
 
-## Toolbox
+- **[terminal-qr](https://github.com/Philip-Walsh/terminal-qr)** — QR codes in your terminal, in C#. Has tests, CI and a Docker image, because even toys deserve a pipeline.
+- **[recipe-api](https://github.com/Philip-Walsh/recipe-api)** — a .NET API with its Helm chart and Harness pipelines in one repo. The whole delivery path, end to end.
+- **[devkit](https://github.com/Philip-Walsh/devkit)** — Python CLI that builds, scans, signs and SBOMs a container in one command. The DevOps I wish lived in everyone's terminal.
+- **[weathernode](https://github.com/Philip-Walsh/weathernode)** — live weather over REST *and* MCP, with caching so the upstream API stops hating you.
+- **[wordsIK](https://github.com/Philip-Walsh/wordsIK)** — language-learning content toolkit in TypeScript. MIT, Hacktoberfest, open to PRs.
+- **[Forbidden Ramen](https://spaghettis.netlify.app/)** — a Next.js ramen builder with bill splitting. Started as a CSS challenge, got out of hand.
 
-- **Platform:** Kubernetes, Helm, Docker, AWS, GCP, Terraform
-- **Delivery:** Harness, GitHub Actions, Jenkins, Argo CD
-- **Languages:** Python, C#, TypeScript, Go
-- **Security & observability:** container vulnerability scanning (Trivy, Grype), SBOM generation, Prometheus, Grafana, Elastic
+### Before this
 
-Daily user of AI coding assistants and MCP tooling.
+Five years at Ericsson in Athlone, finishing as a Senior DevOps Engineer: Backstage plugins for the developer portal, security scanning across the product, and a GenAI coding-assistant pilot that went from a demo to the CEO to company-wide rollout. Before software I taught science and English abroad and spent most weekends in a kayak.
+
+### Toolbox
+
+<div align="center">
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-1a1a1a?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-1a1a1a?style=for-the-badge&logo=helm&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1a1a1a?style=for-the-badge&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-1a1a1a?style=for-the-badge&logo=terraform&logoColor=white)
+![GCP](https://img.shields.io/badge/Google_Cloud-1a1a1a?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-1a1a1a?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Harness](https://img.shields.io/badge/Harness-1a1a1a?style=for-the-badge&logo=harness&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1a1a1a?style=for-the-badge&logo=githubactions&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-1a1a1a?style=for-the-badge&logo=argo&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1a1a1a?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-1a1a1a?style=for-the-badge&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1a1a1a?style=for-the-badge&logo=typescript&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-1a1a1a?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-1a1a1a?style=for-the-badge&logo=grafana&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-1a1a1a?style=for-the-badge&logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-1a1a1a?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+
+</div>
+
+### Numbers, for the curious
+
+<div align="center">
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Philip-Walsh&count_private=true&theme=tokyonight&show_icons=true)
+
+[![Codewars](https://www.codewars.com/users/Philip-W/badges/small)](https://www.codewars.com/users/Philip-W/)
+
+</div>
